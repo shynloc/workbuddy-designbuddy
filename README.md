@@ -43,6 +43,10 @@ python3 tools/build_commercial.py                    # 商业包构建与验证�
 | `dist/` | 各版本的安装包、夹具品牌包、校验和、发布说明 |
 | `tests/probes/` | 第一轮平台探针（已被 QA 候选版取代，保留作参考） |
 
+## 新包重封装
+
+本项目已确定以「品牌设计工坊（Brand Design Workshop）」作为新产品名称，并按独立新包重新封装。执行要求、命名规范、兼容性边界、测试和交付清单见 [HANDOFF_REBRAND.md](HANDOFF_REBRAND.md)。该交接文件由本地 Agent 执行；市场提交前须经负责人确认。
+
 ## 文档
 
 | 文档 | 内容 |
